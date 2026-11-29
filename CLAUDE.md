@@ -20,6 +20,7 @@ Zwei Repos, lokal **nebeneinander** im selben Ordner:
 | `~/OneDrive/Desktop/Soqa Adventure` | `lysoqa/soqa-adventure` (öffentlich) | Online-Koop-Spiel Soqa Adventure (ab Launcher 0.8.0), eigene CLAUDE.md, hat nichts mit Soulgrind zu tun |
 | `~/OneDrive/Desktop/Alien Survivors` | `lysoqa/alien-survivors` (öffentlich) | Survivors-Spiel Alien Survivors (ab Launcher 0.9.0), eigene CLAUDE.md, hat nichts mit Soulgrind zu tun |
 | `~/OneDrive/Desktop/MMO Projekt` | `lysoqa/soqa-online` (öffentlich) | 3D-Online-Rollenspiel Soqa Online (ab Launcher 0.10.0), eigene CLAUDE.md, hat nichts mit Soulgrind zu tun |
+| `~/OneDrive/Desktop/2D Soqa Online` | `lysoqa/soqa-online-2d` (öffentlich) | Soqa Online 2D, Pixel-Fassung von oben (ab Launcher 0.11.0), eigene CLAUDE.md, hat nichts mit Soulgrind zu tun |
 
 Am Spiel wird in `../Soulgrind-Game` gearbeitet, nicht hier.
 
